@@ -95,3 +95,58 @@ Special thanks to Thuận, Jonathan Nguyễn Thy Tường, and Vu Quang Linh for
 **Thank you so much to everyone for your support, interest, and enthusiasm for my modding software!**
 
 I truly appreciate all of you!
+
+
+Soft bản mới nhất anh em nên update nha!
+ 1. Đã chỉnh được lời thoại tất cả nhân vật trong cốt truyện game.
+ 2. Đã tích hợp % ra tỷ lệ skill như skill lông gà, skill đánh xuyên người, skill hút máu, ....
+ 3. Đã tích hợp chọn full ngôi sao đen.
+ 4. Menu chỉnh sửa chọn map mới tùy ý anh em. Menu trực quan dễ dàng thao tác hơn.
+ 5. Đã thành công khi dùng 1 món vũ khí bất kỳ sẽ được kết hợp với 1 skill tùy anh em chọn nhé!
+ Ví dụ kiếm ngắn khi đánh sẽ đánh xuyên qua người địch 100% , ...
+ Thương rồng đánh sẽ kích hoạt skill lông gà, ...
+ Búa rồng đánh sẽ kích hoạt khiên chắn khi địch tấn công mình.
+
+ 6. Đã mở thêm tính năng mới chỉnh skill pháp thuật tùy ý trong game, chờ anh em báo tin vui nhé!
+ 7. Dùng gậy gọi quái ra bất kỳ class nào anh em muốn.
+ 8. Đã thêm % giảm tỷ lệ skill đánh.
+ Ví dụ skill lông gà, skill đánh xuyên người, ... đánh 1 lần quân địch chết có thể giảm xuống còn 1/5 1/4 lượng máu, hp địch bị mất.
+ Các skill khác cũng giảm tương tự.
+ Mục đích chính để nhân vật game xuất skill nhiều lần sẽ thấy game hấp dẫn hơn.
+
+ 9. Soft bản mới nhất mình đã cập nhật chỉnh được icon vũ khí, vật phẩm.
+ 10. Đã fix lỗi không đổi được tên vũ khí, vật phẩm ở vài bản rom khác.
+ 11. Đã fix lỗi không đổi được tên ID nhân vật game ở vài bản rom khác.
+ 12. Rất rất nhiều thay đổi lớn khác trong phiên bản mới nhé anh em.
+
+ Anh Em muốn thay 1 map mới hoàn toàn nên xem video này nhé!
+https://youtu.be/9gqeOeO1RiI
+
+ Big Update Soft TearRing Saga.
+ Xin Lỗi Anh Em vì lỗi quan trọng nên mình mới đăng bài cập nhật phiên bản mới.
+ Anh Em dùng soft bản trước chỉnh ít thì ok nhưng chỉnh quá nhiều, soft xảy ra hiện tượng lag, bị khựng.
+ Anh em xem ảnh bên dưới để biết rõ chi tiết nhé!
+ Trong phiên bản mới mình có thêm tính năng mới là dùng 1 món vũ khí bất kỳ để gọi triệu hồi ra 1 class bất kỳ.
+ Anh Em vẫn có thể gọi 1 lần ra nhiều class khác nhau. Ví dụ trong video mình gọi ra 7 class rồng khác nhau.
+https://youtu.be/dZ9Itxy8l0c
+
+ Còn các class khác anh em nghiên cứu thêm nhé!
+ Dưới cùng menu Triệu hồi quái
+Anh em có thể dùng 1 món vũ khí bất kỳ, để tích hợp 1 skill phép thuật bất kỳ và đồng thời anh em chỉnh luôn được hiệu ứng của skill đó riêng biệt.
+ Có nghĩa là anh em tạo 1 skill phép thuật hoàn toàn mới từ 1 món vũ khí khác.
+ Lưu ý:
+Anh em nên tách biệt rõ lỗi nằm ở mục menu nào nếu có lỗi xảy ra nhé! Có những menu có thông báo có thể treo game, thì những tính năng ở riêng menu đó mới dễ phát sinh lỗi. Còn menu không có cảnh báo treo game anh em cứ test thoải mái.
+ Nếu xảy ra lỗi anh em gửi giúp mình file rom lỗi và nêu lỗi ở đâu để mình fix dễ hơn nha! 
+
+ Link Download Vẫn Không Thay Đổi
+Nhé Anh Em.
+https://www.mediafire.com/file/jjquwcjgutm0f41/TearRing_Saga_Mod_Studio.zip/file
+
+ Multi Languages Bản 18 Ngôn Ngữ:
+https://www.mediafire.com/file/uz4xn41ewhx83g2/TearRing_Saga_Mod_Studio_Multi_Languages.html/file
+
+ Xin chân thành cảm ơn bác Long Mario đã chia sẻ nhiều ý tưởng cho soft.
+ Xin cảm ơn bác Thuận, bạn Jonathan Nguyễn Thy Tường và bạn Vu Quang Linh đã góp ý phát triển thêm.
+
+  Cảm ơn tất cả anh em đã ủng hộ và quan tâm soft mình mod nhé!
+  
